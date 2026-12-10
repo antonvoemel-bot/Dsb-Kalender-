@@ -1,0 +1,6 @@
+{
+  "name": "DSB Kalender Sync",
+  "description": "Live-Vertretungsplan, RFC-konformer iCalendar-Abo-Feed (.ics) und reparierte GitHub-Sync-Konfiguration für DSBmobile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
